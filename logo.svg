@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.85" y2="1">
+      <stop stop-color="#304968"/>
+      <stop offset="0.52" stop-color="#1B2C48"/>
+      <stop offset="1" stop-color="#101B30"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#86F6D6"/>
+      <stop offset="0.48" stop-color="#43DFBF"/>
+      <stop offset="1" stop-color="#18A8CB"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#304C6B"/>
+      <stop offset="1" stop-color="#203650"/>
+    </linearGradient>
+  </defs>
+  <rect x="80" y="90" width="864" height="864" rx="202" fill="#0B1527" opacity=".25"/>
+  <rect x="80" y="76" width="864" height="864" rx="202" fill="url(#tile)"/>
+  <rect x="82" y="78" width="860" height="860" rx="200" fill="none" stroke="#A8C8E7" stroke-opacity=".2" stroke-width="4"/>
+  <rect x="208" y="287" width="604" height="450" rx="64" fill="#0C182B" opacity=".5"/>
+  <rect x="208" y="272" width="604" height="450" rx="64" fill="url(#window)" stroke="#83AACA" stroke-width="18"/>
+  <path d="M219 365 H801" stroke="#83AACA" stroke-width="15"/>
+  <circle cx="268" cy="319" r="13" fill="#8AB2D0"/>
+  <circle cx="309" cy="319" r="13" fill="#8AB2D0" opacity=".8"/>
+  <circle cx="350" cy="319" r="13" fill="#8AB2D0" opacity=".6"/>
+  <path d="M270 442 H392 M270 488 H370" fill="none" stroke="#86ABC8" stroke-opacity=".62" stroke-width="16" stroke-linecap="round"/>
+  <path d="M485 253 Q485 230 508 230 H676 Q699 230 699 253 V656 Q699 673 685 663 L592 594 L499 663 Q485 673 485 656 Z" fill="#0B2436" opacity=".55" transform="translate(0 13)"/>
+  <path d="M478 250 Q478 226 502 226 H670 Q694 226 694 250 V650 Q694 665 681 655 L586 586 L491 655 Q478 665 478 650 Z" fill="url(#ribbon)"/>
+  <path d="M502 230 H670 Q690 230 690 250" fill="none" stroke="#C7FFEB" stroke-opacity=".8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M785 221 Q793 260 830 269 Q793 278 785 317 Q776 278 739 269 Q776 260 785 221Z" fill="#FFD479"/>
+</svg>

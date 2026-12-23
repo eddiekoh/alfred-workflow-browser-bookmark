@@ -31,7 +31,7 @@ package_files() {
     if git rev-parse --git-dir >/dev/null 2>&1; then git ls-files -co --exclude-standard .; else find . -type f | sed 's#^\./##'; fi
   ) | grep -v -E '(^|/)\.DS_Store$' | {
     if [ "$root" = "$repo" ]; then
-      grep -v -E '^(\.github/|\.gitignore$|dist/|dev\.sh$|README|LICENSE|LICENCE|TODO$)'
+      grep -v -E '^(\.github/|\.gitignore$|dist/|dev\.sh$|logo\.svg$|render-icon\.swift$|README|LICENSE|LICENCE|TODO$)'
     else cat; fi
   } | while IFS= read -r f; do [ -e "$root/$f" ] && echo "$f"; done
 }

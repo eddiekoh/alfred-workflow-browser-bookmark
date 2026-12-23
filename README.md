@@ -26,3 +26,7 @@ The workflow bundle ID remains `com.eddiekoh.browsersearch` for compatibility wi
 ## Releases
 
 Push a version tag such as `v1.2.0` to run the GitHub Actions release workflow. It builds the package and attaches it to the GitHub release.
+
+## Icon
+
+The editable artwork is in `logo.svg`. On macOS, run `swift render-icon.swift` to regenerate `icon.png` and `bookmark.png`.
