@@ -1,5 +1,5 @@
 // Usage: osascript -l JavaScript search.js bm|bh "query"
-var LIMIT = 40, COPY_TTL = 30, MISS_TTL = 7 * 86400, PENDING_TTL = 60;
+var LIMIT = 40, COPY_TTL = 30, ICON_TTL = 30 * 86400, MISS_TTL = 7 * 86400, PENDING_TTL = 60;
 var ENV, CACHE, HOME;
 
 // ---------- macOS helpers ----------
@@ -154,7 +154,10 @@ function addIcons(items) {
     var m = /^(https?):\/\/([A-Za-z0-9.-]+(?::\d+)?)/.exec(it.arg);
     if (!m) return;
     var host = m[2].toLowerCase(), base = CACHE + '/icons/' + host.replace(':', '_');
-    if (exists(base + '.png')) { it.icon.path = base + '.png'; return; }
+    if (exists(base + '.png')) {
+      it.icon.path = base + '.png';
+      if (now() - mtime(base + '.png') < ICON_TTL) return;
+    }
     if (exists(base + '.miss') && now() - mtime(base + '.miss') < MISS_TTL) return;
     pending = true;
     if (!exists(base + '.pending') || now() - mtime(base + '.pending') > PENDING_TTL) want[host] = m[1];

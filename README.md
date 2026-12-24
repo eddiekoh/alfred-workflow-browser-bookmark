@@ -11,7 +11,7 @@ Search Safari, Chrome and Firefox bookmarks and browsing history from Alfred on 
 
 Change the keywords and enabled browsers in the workflow configuration. Safari data may require Full Disk Access for Alfred. Browser profiles and available results depend on the data present on your Mac.
 
-Result icons are fetched from the sites and cached locally. The optional Google favicon fallback is off by default and sends domain names to Google when enabled.
+Result icons are fetched from the sites and cached locally for 30 days. The optional Google favicon fallback is off by default and sends domain names to Google when enabled.
 
 ## Development
 
